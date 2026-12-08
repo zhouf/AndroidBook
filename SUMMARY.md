@@ -16,14 +16,14 @@
 * [11-2GridView多栏列表及空数据显示](gridviewduo-lan-lie-biao-ji-kong-shu-ju-xian-shi.md)
 * [11-3RecyclerView列表显示](recyclerview-list.md)
 * [11-4列表查询处理](recyclerview-search.md)
-* [12SQLite数据库](shi-yong-sqlite-shu-ju-ku.md)
+* [12-1 SQLite数据库](shi-yong-sqlite-shu-ju-ku.md)
+* [12-2 使用ROOM访问数据库](room.md)
 * [13-1ViewPager使用](viewpager.md)
 * [13-2ViewPager2使用](viewpager2.md)
 * [13-3CardView的使用](cardview.md)
 * [14-1小圆点起始页面](bottom-circle-indicator.md)
 * [14-2配置页面](preferencesetting.md)
 * [15投票应用小案例](vote_app.md)
-
 
 ---
 ## 补充
@@ -32,3 +32,4 @@
 * [样式修改](app-style.md)
 * [提升Gradle编译速度配置](gradle-set.md)
 * [修改编译版本参数](modify-build-tools.md)
+* [使用Glide加载图片列表](glide.md)

@@ -664,7 +664,8 @@ public int delete(Uri uri, String selection, String[] selectionArgs) {
 
         }
     });
-    getLoaderManager().initLoader(0, null, this);
+    // getLoaderManager().initLoader(0, null, this);
+    LoaderManager.getInstance(this).initLoader(0, null, this);
 }
 ```
 去掉编辑页面的标题显示，通过程序来确定标题内容，修改`AndroidManifest`文件，删除`EditorActivity`配置中如下行内容
@@ -702,10 +703,12 @@ public class EditorActivity extends AppCompatActivity implements LoaderManager.L
         ...
         setupSpinner();
 
-        getLoaderManager().initLoader(2,null,this);
+        // getLoaderManager().initLoader(2,null,this);
+                
+        LoaderManager.getInstance(this).initLoader(2, null, this);
     }
 ```
-添加接口对应的方法
+添加接口对应的方法，需导入`import androidx.loader.content.CursorLoader;`类
 ```
 @Override
 public Loader<Cursor> onCreateLoader(int id, Bundle args) {
